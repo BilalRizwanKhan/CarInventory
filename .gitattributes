@@ -1,0 +1,6 @@
+* text=auto
+
+# Shipped binaries must never be treated as text
+*.exe  binary
+*.dll  binary
+*.db   binary
